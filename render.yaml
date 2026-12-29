@@ -1,0 +1,39 @@
+services:
+  - type: web
+    name: cyborg-art
+    runtime: static
+    buildCommand: python3 build.py
+    staticPublishPath: dist
+    autoDeployTrigger: off
+    headers:
+      - path: /img/previews/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /*.html
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /market/*.js
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /*.js
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /*.css
+        name: Cache-Control
+        value: public, max-age=0, must-revalidate
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+    routes:
+      - type: redirect
+        source: /blog/crossing
+        destination: /blog/crossing-culture/
+      - type: redirect
+        source: /blog/genesis
+        destination: /blog/hiding-behind-the-machine/
+      - type: redirect
+        source: /blog/botto
+        destination: /blog/billion-dollar-robot/
+      - type: redirect
+        source: /partners
+        destination: /network/
