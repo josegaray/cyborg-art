@@ -31,3 +31,6 @@ Release v32 improves initial delivery: static route headings, critical styles an
 
 
 Release v34 adds approved, page-specific share previews for all 104 artist profiles and 785 artworks. Cards use existing media, the original Big Noodle Cyborg wordmark and a larger rounded-square icon centered against the letters. Artist cards show the profile identity and up to two supporting works. Artwork cards keep the full composition, title and artist credit. All seven main-page and three article preview choices are preserved. The v33 performance and Market application assets are unchanged. Preview filenames are content-derived and immutable; the earlier media remains available for rollback.
+
+
+Release v35 adds fallback glyph rendering for non-Latin titles, infinity symbols and musical-note markers in 46 artwork cards. The approved card layouts, all artist cards and the rest of the application remain unchanged.
