@@ -36,4 +36,16 @@ services:
         destination: /blog/billion-dollar-robot/
       - type: redirect
         source: /partners
-        destination: /network/
+        destination: /about/
+      - type: redirect
+        source: /blog-botto
+        destination: /blog/billion-dollar-robot/
+      - type: redirect
+        source: /blog/blog-botto
+        destination: /blog/billion-dollar-robot/
+      - type: redirect
+        source: /network
+        destination: /about/
+      - type: redirect
+        source: /network/
+        destination: /about/
