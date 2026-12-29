@@ -2,7 +2,7 @@
 
 Cyborg Collection is a Render Static Site with artwork media on Cloudflare R2, following the Wagies/Gradery deployment pattern.
 
-The 57.2 MB application archive is pinned by SHA256 in `release.json`. R2 holds versioned artwork originals and responsive previews separately from the app. Media URLs use `https://media.cyborg.art/v27/` with immutable caching. Originals remain available; the gallery loads lightweight previews as they enter the viewport.
+The 57.5 MB application archive is pinned by SHA256 in `release.json`. R2 holds versioned artwork originals and responsive previews separately from the app. Media URLs use `https://media.cyborg.art/v27/` with immutable caching. Originals remain available; the gallery loads lightweight previews as they enter the viewport.
 
 Render service: `srv-dcphjc6k1f9s73er2mm0`, https://cyborg-art.onrender.com.
 
@@ -28,3 +28,6 @@ Release v31 audits all 785 artwork records, recovers source media for 784, displ
 
 
 Release v32 improves initial delivery: static route headings, critical styles and title font, small mobile header images, route-specific data, delayed motion, responsive editorial images and table logos, and a compact current-market payload with unchanged graph and valuations. Original artwork media is unchanged.
+
+
+Release v34 adds approved, page-specific share previews for all 104 artist profiles and 785 artworks. Cards use existing media, the original Big Noodle Cyborg wordmark and a larger rounded-square icon centered against the letters. Artist cards show the profile identity and up to two supporting works. Artwork cards keep the full composition, title and artist credit. All seven main-page and three article preview choices are preserved. The v33 performance and Market application assets are unchanged. Preview filenames are content-derived and immutable; the earlier media remains available for rollback.
