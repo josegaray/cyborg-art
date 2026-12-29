@@ -2,7 +2,7 @@
 
 Cyborg Collection is a Render Static Site with artwork media on Cloudflare R2, following the Wagies/Gradery deployment pattern.
 
-The 26.5 MB application archive is pinned by SHA256 in `release.json`. R2 holds versioned artwork originals and responsive previews separately from the app. Media URLs use `https://media.cyborg.art/v27/` with immutable caching. Originals remain available; the gallery loads lightweight previews as they enter the viewport.
+The 57.2 MB application archive is pinned by SHA256 in `release.json`. R2 holds versioned artwork originals and responsive previews separately from the app. Media URLs use `https://media.cyborg.art/v27/` with immutable caching. Originals remain available; the gallery loads lightweight previews as they enter the viewport.
 
 Render service: `srv-dcphjc6k1f9s73er2mm0`, https://cyborg-art.onrender.com.
 
@@ -25,3 +25,6 @@ The photo chapter is named Post-photography and video; its existing ?chapter=pho
 
 
 Release v31 audits all 785 artwork records, recovers source media for 784, displays the source files on artwork pages, and supplies uncropped responsive previews for galleries. All 119 movie records use full-resolution H.264 masters. DeepDream #8 remains without configured token media. Source receipts and quality audits are retained privately; the public bundle includes only presentation data. New media uses immutable content-derived filenames under v27; existing media and rollback releases remain available.
+
+
+Release v32 improves initial delivery: static route headings, critical styles and title font, small mobile header images, route-specific data, delayed motion, responsive editorial images and table logos, and a compact current-market payload with unchanged graph and valuations. Original artwork media is unchanged.
