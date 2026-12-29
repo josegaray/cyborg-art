@@ -1,8 +1,8 @@
 {
-  "version": "v2026.12.29-v43",
-  "url": "https://pub-e7776c46372e42ee8bdfdb33fdbe58ac.r2.dev/v43/_releases/cyborg-web-v43.zip",
-  "sha256": "dd776d23d65c107df987f1a527e1ba1dd0c27094cb2b758500af20a9c2c5774a",
-  "bytes": 58068560,
+  "version": "v2026.12.29-v45",
+  "url": "https://pub-e7776c46372e42ee8bdfdb33fdbe58ac.r2.dev/v45/_releases/cyborg-web-v45.zip",
+  "sha256": "0f57d8ffb8c5612e28bec9b942911baf014f6f16e7ca26fe089cad4888ba77e2",
+  "bytes": 58070465,
   "media_base": "https://media.cyborg.art/v27/",
   "media_bucket": "cyborg-art-media"
 }
