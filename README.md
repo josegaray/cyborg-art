@@ -34,3 +34,6 @@ Release v34 adds approved, page-specific share previews for all 104 artist profi
 
 
 Release v35 adds fallback glyph rendering for non-Latin titles, infinity symbols and musical-note markers in 46 artwork cards. The approved card layouts, all artist cards and the rest of the application remain unchanged.
+
+
+Release v41 adds linked Career milestones after reviewing all 104 catalogue artist profiles. The update merges 279 new career rows and 334 event, organizer and artist source links across 90 profiles, primarily covering 2022–2026. Existing biographies, portraits and career text remain intact. Profiles with unavailable or unresolved identities receive no unverified career claims. The application preserves the v40 homepage copy, current Market data, Timeline framing and approved share previews.
